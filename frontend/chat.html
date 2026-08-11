@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Company Chatbot</title>
+
+    <link
+        rel="stylesheet"
+        href="/css/chat.css"
+    >
+</head>
+
+<body>
+
+    <div class="chat-app">
+
+        <!-- Header -->
+        <header class="chat-header">
+
+            <div class="assistant-info">
+
+                <div class="assistant-icon">
+                    🤖
+                </div>
+
+                <div>
+                    <h2>Company Assistant</h2>
+                    <span>● Online</span>
+                </div>
+
+            </div>
+
+            <div class="user-info">
+
+                <span id="employeeName">
+                    Employee
+                </span>
+
+                <button id="logoutButton">
+                    Logout
+                </button>
+
+            </div>
+
+        </header>
+
+
+        <!-- Chat Messages -->
+        <main
+            id="chatMessages"
+            class="chat-messages"
+        >
+
+            <div class="message-row bot-row">
+
+                <div class="message-avatar">
+                    🤖
+                </div>
+
+                <div class="message bot-message">
+
+                    <p>
+                        Hello! 👋
+                    </p>
+
+                    <p>
+                        I'm your Company Assistant.
+                        How can I help you today?
+                    </p>
+
+                </div>
+
+            </div>
+
+        </main>
+
+
+        <!-- Input Area -->
+        <footer class="chat-input-area">
+
+            <form id="chatForm">
+
+                <input
+                    type="text"
+                    id="messageInput"
+                    placeholder="Ask something..."
+                    autocomplete="off"
+                >
+
+                <button
+                    type="submit"
+                    id="sendButton"
+                >
+                    ➤
+                </button>
+
+            </form>
+
+        </footer>
+
+    </div>
+
+
+    <script src="/js/chat.js"></script>
+
+</body>
+
+</html>
